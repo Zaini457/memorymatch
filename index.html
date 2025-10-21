@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Memory Match Game</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="game-container">
+  <h1>Memory Match Game</h1>
+
+  <div class="scoreboard">
+    <span>Moves: <span id="moves">0</span></span>
+    <span>Matches: <span id="matches">0</span></span>
+    <span>Time: <span id="timer">0</span>s</span>
+    <span>Best Time: <span id="bestTime">--</span>s</span>
+  </div>
+
+  <div class="controls">
+    <button id="themeBtn">Switch to Dark Mode</button>
+    <label for="emojiTheme">Emoji Theme:</label>
+    <select id="emojiTheme">
+      <option value="fruits">Fruits 🍎🍌🍒</option>
+      <option value="animals">Animals 🐶🐱🐭</option>
+      <option value="sports">Sports ⚽🏀🏈</option>
+      <option value="random">Random 🎲</option>
+    </select>
+    <button id="restartBtn">Restart Game</button> <!-- Restart button above cards -->
+  </div>
+
+  <div class="game-grid" id="gameGrid"></div>
+
+  <div class="leaderboard">
+    <h3>Top 3 Times</h3>
+    <ol id="leaderboardList"></ol>
+  </div>
+</div>
+
+<!-- Confetti Canvas -->
+<canvas id="confettiCanvas" style="position:fixed;top:0;left:0;width:100%;height:100%;pointer-events:none;z-index:9999;"></canvas>
+
+<!-- Sounds -->
+<audio id="matchSound" src="https://freesound.org/data/previews/256/256113_3263906-lq.mp3"></audio>
+<audio id="mismatchSound" src="https://freesound.org/data/previews/256/256121_3263906-lq.mp3"></audio>
+<audio id="winSound" src="https://freesound.org/data/previews/320/320655_5260875-lq.mp3"></audio>
+
+<script src="script.js"></script>
+</body>
+</html>
